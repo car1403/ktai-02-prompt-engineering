@@ -73,8 +73,9 @@
 **7. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-question = "요금 문의입니다"
-print(question[-1])
+text = "요금 문의입니다"
+answer = text[-1]
+print(answer)
 ```
 
 **답:** `________________________________________`
@@ -84,23 +85,36 @@ print(question[-1])
 **8. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-request = {"question": "배송은 언제 오나요?", "category": "배송"}
-print(request["category"])
+price = 1000
+count = 3
+total = price * count
+
+if total >= 2500:
+    total = total - 500
+
+print(total)
 ```
 
 **답:** `________________________________________`
 
 ---
 
-**9. 다음 코드는 질문을 총 몇 줄 출력하나요?**
+**9. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-questions = ["요금이 궁금해요.", "배송이 궁금해요."]
-for question in questions:
-    print(question)
+numbers = [3, 5, 7]
+total = 0
+
+for number in numbers:
+    if number > 4:
+        total = total + number
+    else:
+        total = total - number
+
+print(total)
 ```
 
-**답:** `__________` 줄
+**답:** `________________________________________`
 
 ---
 
@@ -159,12 +173,17 @@ for question in questions:
 
 ---
 
-**15. question 변수의 값이 문자열에 들어가도록 빈칸을 채우세요.**
+**15. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-question = "비밀번호를 잊었어요."
-prompt = f"질문: __________"
-print(prompt)
+a = 8
+b = 3
+
+a = a + b
+b = a - b
+result = a * 2 - b
+
+print(result)
 ```
 
 **답:** `________________________________________`
@@ -174,39 +193,55 @@ print(prompt)
 **16. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-import json
+prices = [100, 200, 300]
+prices[1] = prices[0] + prices[2]
+total = 0
 
-result = json.loads('{"category": "배송", "answer": "확인 중입니다."}')
-print(result["category"])
+for price in prices:
+    if price >= 300:
+        total = total + price
+
+print(total)
 ```
 
 **답:** `________________________________________`
 
 ---
 
-**17. 공통 지시 변수를 전달하려면 빈칸에 무엇을 써야 하나요?**
-
-아래 call_model은 수업에서 사용한 공통 함수입니다. 코드를 실행할 필요는 없습니다.
+**17. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-question = "이번 달 요금이 궁금해요."
-instructions = "한국어로 짧게 답하세요."
-answer = call_model(question, instructions=__________)
+def calculate(a, b):
+    result = a + b
+    if result > 10:
+        result = result - 3
+    else:
+        result = result + 3
+    return result
+
+first = calculate(7, 5)
+answer = calculate(first, 2)
+print(answer)
 ```
 
 **답:** `________________________________________`
 
 ---
 
-**18. 다음 A/B 코드에서 두 호출에 공통으로 전달하는 사용자 질문의 변수 이름은 무엇인가요?**
+**18. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-question = "비밀번호를 잊었어요."
-instructions_a = "짧게 답하세요."
-instructions_b = "짧게 답하고 다음 행동을 한 가지 안내하세요."
+number = 10
 
-answer_a = call_model(question, instructions=instructions_a)
-answer_b = call_model(question, instructions=instructions_b)
+if number > 5:
+    number = number - 3
+
+if number < 8:
+    number = number * 2
+else:
+    number = number + 2
+
+print(number)
 ```
 
 **답:** `________________________________________`
@@ -259,32 +294,32 @@ answer_b = call_model(question, instructions=instructions_b)
 
 **23. 다음 코드의 출력은 무엇인가요?**
 
-출력되는 두 줄을 순서대로 적으세요.
-
 ```python
-instruction = "짧게 답하세요."
-question = "배송 문의입니다."
-prompt = f"{instruction}\n질문: {question}"
-print(prompt)
+balance = 100
+amounts = [30, 50, 40]
+
+for amount in amounts:
+    if amount <= balance:
+        balance = balance - amount
+
+print(balance)
 ```
 
-**첫째 줄:** `________________________________________`
-
-**둘째 줄:** `________________________________________`
+**답:** `________________________________________`
 
 ---
 
 **24. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-questions = ["요금 문의", "   ", "배송 문의"]
-count = 0
+numbers = [5, 10, 15, 20]
+total = 0
 
-for question in questions:
-    if question.strip():
-        count += 1
+for number in numbers:
+    if number > 10:
+        total = total + number
 
-print(count)
+print(total)
 ```
 
 **답:** `________________________________________`
@@ -294,21 +329,34 @@ print(count)
 **25. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-def make_prompt(question):
-    return "질문: " + question
+def calculate(number):
+    result = number * 3
+    if result > 10:
+        result = result - 2
+    else:
+        result = result + 2
+    return result
 
-print(make_prompt("요금 문의"))
+numbers = [2, 4, 6]
+total = 0
+
+for number in numbers:
+    result = calculate(number)
+    total = total + result
+
+print(total)
 ```
 
 **답:** `________________________________________`
 
 ---
 
-**26. 다음 코드에서 꺼내는 문자는 무엇인가요?**
+**26. 다음 코드의 출력은 무엇인가요?**
 
 ```python
 text = "PROMPT"
-print(text[3])
+answer = text[3]
+print(answer)
 ```
 
 **답:** `________________________________________`
@@ -319,55 +367,150 @@ print(text[3])
 
 ```python
 text = "배송상태확인"
-print(text[2:4])
+answer = text[2:4]
+print(answer)
 ```
 
 **답:** `________________________________________`
 
 ---
 
-**28. 문자열의 가운데 문자를 꺼내는 코드입니다. 출력은 무엇인가요?**
+**28. 다음 코드의 출력은 무엇인가요?**
 
 ```python
 text = "AI모델학습법"
-middle = len(text) // 2
-print(text[middle])
+index = 1 + 2
+answer = text[index]
+print(answer)
 ```
 
 **답:** `________________________________________`
 
 ---
 
-**29. 다음 코드의 두 줄 출력을 순서대로 적으세요.**
+**29. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-message = "  유형:배송|질문:언제 오나요?  "
-parts = message.strip().split("|")
-category = parts[0].split(":", 1)[1]
-question = parts[1].split(":", 1)[1]
+numbers = [1, 2, 3, 4]
+total = 0
 
-print(category)
-print(question)
+for number in numbers:
+    result = number * 2
+    if result > 4:
+        total = total + result
+
+print(total)
 ```
 
-**첫째 줄:** `________________________________________`
-
-**둘째 줄:** `________________________________________`
+**답:** `________________________________________`
 
 ---
 
 **30. 다음 코드의 출력은 무엇인가요?**
 
-문자열에서 금액을 꺼내 정수로 바꾼 뒤 합산합니다.
+```python
+numbers = [10, 20, 30]
+total = 100
+
+for number in numbers:
+    total = total - number
+    if total < 60:
+        total = total + 5
+
+print(total)
+```
+
+**답:** `________________________________________`
+
+---
+
+**31. 다음 코드의 출력은 무엇인가요?**
 
 ```python
-text = "요금:12000,배송:3000"
+numbers = [2, 3, 4]
+result = 1
+
+for number in numbers:
+    result = result * number
+    if result > 10:
+        result = result - 5
+
+print(result)
+```
+
+**답:** `________________________________________`
+
+---
+
+**32. 다음 코드의 출력은 무엇인가요?**
+
+```python
+numbers = [4, 7, 10, 13]
+count = 0
+
+for number in numbers:
+    if number >= 10:
+        count = count + 1
+
+result = count * 5
+print(result)
+```
+
+**답:** `________________________________________`
+
+---
+
+**33. 다음 코드의 출력은 무엇인가요?**
+
+```python
+def calculate(number, bonus=2):
+    result = number * 2
+    if result >= 10:
+        result = result - bonus
+    else:
+        result = result + bonus
+    return result
+
+first = calculate(4)
+second = calculate(6, bonus=3)
+answer = first + second
+print(answer)
+```
+
+**답:** `________________________________________`
+
+---
+
+**34. 다음 코드의 출력은 무엇인가요?**
+
+```python
+numbers = [2, 4, 6]
 total = 0
 
-for item in text.split(","):
-    amount = item.split(":")[1]
-    total += int(amount)
+for number in numbers:
+    result = number * 2
+    total = total + result
+    if total > 10:
+        total = total - 3
 
+print(total)
+```
+
+**답:** `________________________________________`
+
+---
+
+**35. 다음 코드의 출력은 무엇인가요?**
+
+```python
+numbers = [10, 20, 30, 40]
+total = 0
+
+for number in numbers:
+    if number >= 20:
+        total = total + number
+
+total = total - 10
 print(total)
 ```
 

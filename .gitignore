@@ -6,5 +6,5 @@ __pycache__/
 .env
 .env.*
 outputs/
-
+/ANSWERS.md
 !.env.example
